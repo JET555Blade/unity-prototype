@@ -1,0 +1,36 @@
+# --- Unity generated ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Bb]uildReport/
+UserSettings/
+Logs/
+MemoryCaptures/
+SysInfo.txt
+
+# --- Unity caches (可視化・Beeなど) ---
+/Library/
+*.pidb
+*.svd
+
+# --- Addressables/StreamingAssets(ビルド生成物) ---
+/Assets/AddressableAssetsData/*/*.bin*
+/Assets/StreamingAssets/aa/*
+
+# --- Test/Recordings（必要に応じて） ---
+/Recordings/
+
+# --- IDE/Editor ---
+.vscode/
+.idea/
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
